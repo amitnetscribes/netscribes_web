@@ -22,7 +22,7 @@ const Hero = () => {
         }}
       >
         <img
-          src="https://images.unsplash.com/photo-1758691736424-4b4273948341"
+          src="https://customer-assets.emergentagent.com/job_netscribes-replica/artifacts/xr1zwosl_shutterstock_1722692896.jpg"
           alt="Business professional analyzing data"
           className="w-full h-full object-cover"
         />

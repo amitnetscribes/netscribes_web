@@ -38,11 +38,12 @@ const Navbar = () => {
         <div className="container mx-auto px-6">
           <div className="flex items-center justify-between h-16">
             {/* Logo with hover effect */}
-            <div className="flex items-center space-x-2 group cursor-pointer">
-              <div className="w-8 h-8 bg-gradient-to-br from-gray-600 to-gray-800 rounded-lg flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-300">
-                <span className="text-white font-bold text-lg">N</span>
-              </div>
-              <span className="text-xl font-bold text-gray-900 transform group-hover:translate-x-1 transition-transform duration-300">netscribes</span>
+            <div className="flex items-center group cursor-pointer">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_netscribes-replica/artifacts/sm9z51o0_image.png"
+                alt="Netscribes Logo"
+                className="h-10 w-auto transform group-hover:scale-105 transition-transform duration-300"
+              />
             </div>
 
             {/* Center Navigation with underline animation */}

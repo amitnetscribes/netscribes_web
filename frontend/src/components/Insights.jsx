@@ -12,24 +12,21 @@ const Insights = () => {
       description: 'Real-world transformations and measurable impact stories',
       stat: 'Increased operational efficiency by 35%',
       image: 'https://images.unsplash.com/photo-1758691736433-4078b93abd72',
-      cta: 'Explore Case Studies',
-      shape: '50% 50% 30% 70% / 60% 40% 60% 40%'
+      cta: 'Explore Case Studies'
     },
     {
       title: 'Blogs',
       description: 'Cutting-edge insights and thought leadership content',
       stat: 'Generated 500% increase in qualified leads',
       image: 'https://images.unsplash.com/photo-1758519289074-9de36003622b',
-      cta: 'Explore Blogs',
-      shape: '70% 30% 50% 50% / 50% 50% 30% 70%'
+      cta: 'Explore Blogs'
     },
     {
       title: 'Whitepapers',
       description: 'Comprehensive research and strategic frameworks',
       stat: 'Reduced compliance costs by 40%',
       image: 'https://images.unsplash.com/photo-1758691463193-9d2b21fdb3ba',
-      cta: 'Explore Whitepapers',
-      shape: '40% 60% 70% 30% / 40% 60% 50% 50%'
+      cta: 'Explore Whitepapers'
     }
   ];
 
@@ -69,16 +66,14 @@ const Insights = () => {
           {insights.map((insight, index) => (
             <div
               key={index}
-              className={`group bg-white overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-700 transform perspective-1000 ${
+              className={`group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-700 transform perspective-1000 ${
                 isVisible 
                   ? 'opacity-100 translate-y-0' 
                   : 'opacity-0 translate-y-20'
               }`}
               style={{ 
                 transitionDelay: `${index * 200 + 200}ms`,
-                transformStyle: 'preserve-3d',
-                borderRadius: insight.shape,
-                animation: 'morph 10s ease-in-out infinite'
+                transformStyle: 'preserve-3d'
               }}
               onMouseEnter={(e) => {
                 e.currentTarget.style.transform = 'translateY(-12px) rotateX(5deg) scale(1.02)';

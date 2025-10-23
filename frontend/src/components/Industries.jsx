@@ -11,38 +11,32 @@ const Industries = () => {
     {
       title: 'Automotive',
       description: 'Helping OEMs and mobility providers optimize fleets with data-driven insights and connected vehicle innovation.',
-      image: 'https://images.pexels.com/photos/8482870/pexels-photo-8482870.jpeg',
-      shape: '40% 60% 60% 40% / 60% 30% 70% 40%'
+      image: 'https://images.pexels.com/photos/8482870/pexels-photo-8482870.jpeg'
     },
     {
       title: 'Technology',
       description: 'Empowering tech companies with market intelligence and innovation strategies for sustained growth.',
-      image: 'https://images.unsplash.com/photo-1760346546767-95b89356a6bb',
-      shape: '30% 70% 70% 30% / 60% 40% 60% 40%'
+      image: 'https://images.unsplash.com/photo-1760346546767-95b89356a6bb'
     },
     {
       title: 'Banking & Insurance',
       description: 'Delivering financial services insights and risk management solutions for competitive advantage.',
-      image: 'https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg',
-      shape: '60% 40% 30% 70% / 40% 60% 40% 60%'
+      image: 'https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg'
     },
     {
       title: 'Life Sciences & Healthcare',
       description: 'Supporting healthcare organizations with research insights and patient-centered innovation.',
-      image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef',
-      shape: '50% 50% 50% 50% / 60% 40% 60% 40%'
+      image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef'
     },
     {
       title: 'FMCG',
       description: 'Providing consumer insights and market trends to drive product innovation and market success.',
-      image: 'https://images.unsplash.com/photo-1709715357520-5e1047a2b691',
-      shape: '40% 60% 40% 60% / 50% 50% 50% 50%'
+      image: 'https://images.unsplash.com/photo-1709715357520-5e1047a2b691'
     },
     {
       title: 'Ecommerce',
       description: 'Enabling online retailers with analytics and optimization strategies for enhanced customer experiences.',
-      image: 'https://images.unsplash.com/photo-1616587656977-ac36a5a430bc',
-      shape: '70% 30% 50% 50% / 30% 70% 30% 70%'
+      image: 'https://images.unsplash.com/photo-1616587656977-ac36a5a430bc'
     }
   ];
 
@@ -87,16 +81,14 @@ const Industries = () => {
           {industries.map((industry, index) => (
             <div
               key={index}
-              className={`group relative overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-700 transform perspective-1000 ${
+              className={`group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-700 transform perspective-1000 ${
                 isVisible 
                   ? 'opacity-100 translate-y-0 rotate-0' 
                   : 'opacity-0 translate-y-20 rotate-3'
               }`}
               style={{ 
                 transitionDelay: `${index * 150 + 200}ms`,
-                transformStyle: 'preserve-3d',
-                borderRadius: industry.shape,
-                animation: 'morph 12s ease-in-out infinite'
+                transformStyle: 'preserve-3d'
               }}
               onMouseEnter={() => setHoveredIndex(index)}
               onMouseLeave={() => setHoveredIndex(null)}

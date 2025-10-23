@@ -15,11 +15,12 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <div className="flex items-center space-x-2 mb-4">
-              <div className="w-8 h-8 bg-gradient-to-br from-gray-400 to-gray-600 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-lg">N</span>
-              </div>
-              <span className="text-xl font-bold">netscribes</span>
+            <div className="mb-4">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_netscribes-replica/artifacts/sm9z51o0_image.png"
+                alt="Netscribes Logo"
+                className="h-10 w-auto brightness-0 invert"
+              />
             </div>
             <p className="text-gray-400 text-sm mb-4">
               Turning today's data into tomorrow's advantage.

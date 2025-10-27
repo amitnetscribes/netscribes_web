@@ -12,10 +12,10 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden pt-24">
-      {/* Background Image with Parallax */}
+    <section className="relative min-h-screen flex items-center overflow-hidden pt-28">
+      {/* Background Image with Parallax - Full coverage */}
       <div 
-        className="absolute inset-0"
+        className="absolute top-0 left-0 right-0 bottom-0"
         style={{
           transform: `translateY(${scrollY * 0.5}px) scale(${1 + scrollY * 0.0002})`,
           transition: 'transform 0.1s ease-out'
@@ -24,7 +24,8 @@ const Hero = () => {
         <img
           src="https://customer-assets.emergentagent.com/job_netscribes-replica/artifacts/xr1zwosl_shutterstock_1722692896.jpg"
           alt="Business professional analyzing data"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover object-center"
+          style={{ minHeight: '100vh' }}
         />
         {/* Gradient Overlays for text visibility */}
         <div className="absolute inset-0 bg-gradient-to-r from-gray-900/90 via-gray-900/70 to-gray-900/50"></div>

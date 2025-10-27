@@ -12,7 +12,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden pt-28">
+    <section className="relative min-h-screen flex items-center overflow-hidden mt-[106px]">
       {/* Background Image with Parallax - Full coverage */}
       <div 
         className="absolute top-0 left-0 right-0 bottom-0"
